@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="每日坚果礼盒插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e8c9"/>
+      <stop offset="1" stop-color="#fdf7e9"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d98d55"/>
+      <stop offset="1" stop-color="#a85a2d"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5a36c"/>
+      <stop offset="1" stop-color="#bd6d3b"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6d478"/>
+      <stop offset="1" stop-color="#e8b94e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.52">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#8f5a2f" flood-opacity="0.25"/>
+    </filter>
+    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#8f5a2f" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="112" cy="76" r="130" fill="#f1ddbb" opacity="0.72"/>
+  <circle cx="704" cy="372" r="158" fill="#f3e5c9" opacity="0.65"/>
+  <ellipse cx="400" cy="370" rx="270" ry="30" fill="#bca37d" opacity="0.22"/>
+
+  <!-- 左上角主题标签 -->
+  <g filter="url(#softShadow)">
+    <rect x="46" y="38" width="128" height="42" rx="21" fill="#2f7d5c"/>
+    <text x="110" y="65" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="bold" fill="#f7fff9">零食特产</text>
+  </g>
+
+  <!-- 坚果装饰：左侧 -->
+  <g transform="rotate(-18 128 232)">
+    <ellipse cx="128" cy="232" rx="48" ry="28" fill="#d59a58"/>
+    <ellipse cx="116" cy="220" rx="20" ry="8" fill="#e8bb83" opacity="0.8"/>
+  </g>
+  <g transform="rotate(28 106 302)">
+    <ellipse cx="106" cy="302" rx="38" ry="24" fill="#c9874d"/>
+    <path d="M80 302 Q106 286 132 302" fill="none" stroke="#f1c895" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <circle cx="166" cy="158" r="31" fill="#cc9d66"/>
+    <path d="M145 145 C158 133 172 138 181 151 C166 145 157 150 148 163 Z" fill="#ae7d47" opacity="0.85"/>
+    <path d="M146 170 C156 179 174 179 187 164" fill="none" stroke="#f0d2a5" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- 坚果装饰：右侧 -->
+  <g transform="rotate(22 676 192)">
+    <ellipse cx="676" cy="192" rx="47" ry="27" fill="#d49a58"/>
+    <ellipse cx="666" cy="181" rx="19" ry="8" fill="#efc591" opacity="0.8"/>
+  </g>
+  <g transform="rotate(-16 690 282)">
+    <ellipse cx="690" cy="282" rx="38" ry="23" fill="#c68a51"/>
+    <path d="M664 282 Q690 267 716 282" fill="none" stroke="#efc491" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <circle cx="632" cy="128" r="29" fill="#d1a26d"/>
+    <path d="M613 122 C625 108 640 112 650 123 C636 118 627 123 619 135 Z" fill="#b3814c" opacity="0.82"/>
+  </g>
+
+  <!-- 坚果装饰：底部 -->
+  <g>
+    <circle cx="260" cy="390" r="12" fill="#b54c3e"/>
+    <circle cx="287" cy="406" r="9" fill="#c45b4a"/>
+    <circle cx="305" cy="383" r="10" fill="#a9473a"/>
+    <ellipse cx="505" cy="391" rx="26" ry="15" fill="#d0a066" transform="rotate(18 505 391)"/>
+    <ellipse cx="548" cy="406" rx="22" ry="13" fill="#b97c43" transform="rotate(-12 548 406)"/>
+    <ellipse cx="239" cy="166" rx="9" ry="17" fill="#739b54" transform="rotate(-35 239 166)"/>
+    <ellipse cx="574" cy="178" rx="9" ry="16" fill="#739b54" transform="rotate(38 574 178)"/>
+  </g>
+  <circle cx="400" cy="260" r="300" fill="url(#glow)"/>
+
+  <!-- 礼盒主体 -->
+  <g filter="url(#shadow)">
+    <rect x="226" y="204" width="348" height="176" rx="24" fill="url(#box)"/>
+    <rect x="194" y="151" width="412" height="78" rx="22" fill="url(#lid)"/>
+    <rect x="234" y="161" width="332" height="10" rx="5" fill="#f3be8e" opacity="0.55"/>
+    <rect x="282" y="196" width="236" height="16" rx="8" fill="#b96c3b" opacity="0.45"/>
+  </g>
+
+  <!-- 礼盒丝带 -->
+  <rect x="380" y="151" width="38" height="229" fill="url(#ribbon)"/>
+  <rect x="380" y="326" width="38" height="54" fill="url(#ribbon)" opacity="0.92"/>
+  <rect x="193" y="181" width="414" height="28" fill="url(#ribbon)" opacity="0.96"/>
+  <path d="M382 181 C333 142 312 172 350 190 C364 197 375 191 382 181 Z" fill="#f6d478" stroke="#dba83f" stroke-width="2"/>
+  <path d="M418 181 C467 142 488 172 450 190 C436 197 425 191 418 181 Z" fill="#f6d478" stroke="#dba83f" stroke-width="2"/>
+  <circle cx="400" cy="184" r="15" fill="#f7d77d" stroke="#dba83f" stroke-width="2"/>
+  <path d="M400 199 C394 219 392 239 394 257" fill="none" stroke="#efc55e" stroke-width="9" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- 标签 -->
+  <g>
+    <rect x="265" y="233" width="270" height="103" rx="18" fill="#fff8e8" stroke="#efd8ad" stroke-width="2"/>
+    <text x="400" y="279" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="bold" fill="#5d3a22">每日坚果礼盒</text>
+    <text x="400" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" letter-spacing="2" fill="#a27345">MIXED NUTS · 6 种搭配</text>
+  </g>
+
+  <!-- 点缀十字星光 -->
+  <g fill="#e7ae4f">
+    <path d="M95 132 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.85"/>
+    <path d="M712 118 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" opacity="0.7"/>
+    <path d="M590 92 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" opacity="0.7"/>
+  </g>
+</svg>
