@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>闲味铺子｜个性化线上商城</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div class="brand" id="brandName">闲味铺子 <small>SNACK STORE</small></div>
+    <div class="top-note">零食特产 · 休闲好味</div>
+    <a class="cart-link" href="#cartArea">购物车 <b id="cartCount">0</b></a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <p class="eyebrow">ONLINE SHOPPING</p>
+      <h1 id="heroTitle">欢迎来到闲味铺子</h1>
+      <p class="hero-text" id="heroText">爆米花、黑巧克力与每日坚果，陪你度过每一个休闲时刻。</p>
+      <a class="hero-link" href="#goodsArea">开始选购</a>
+    </div>
+    <div class="hero-icon">🍿</div>
+  </div>
+
+  <div class="clock-order-grid">
+    <div class="panel clock-panel">
+      <p class="eyebrow">CURRENT TIME</p>
+      <h2>现在几点？</h2>
+      <div class="clock">
+        <i class="num n12">12</i><i class="num n1">1</i><i class="num n2">2</i><i class="num n3">3</i>
+        <i class="num n4">4</i><i class="num n5">5</i><i class="num n6">6</i><i class="num n7">7</i>
+        <i class="num n8">8</i><i class="num n9">9</i><i class="num n10">10</i><i class="num n11">11</i>
+        <i class="hand hour" id="hourHand"></i>
+        <i class="hand minute" id="minuteHand"></i>
+        <i class="hand second" id="secondHand"></i>
+        <i class="pin"></i>
+      </div>
+      <div class="digital" id="digitalTime">00:00:00</div>
+      <div class="date" id="dateText">正在获取日期</div>
+      <div class="time-rule" id="timeRule">正在判断优惠时段</div>
+    </div>
+
+    <div class="panel order-panel" id="cartArea">
+      <p class="eyebrow">ORDER SUMMARY</p>
+      <h2>我的购物车</h2>
+      <div id="cartItems" class="cart-items">请先选择商品。</div>
+      <div class="summary">
+        <div><p>商品总额</p><b id="goodsTotal">¥0.00</b></div>
+        <div><p>配送费用</p><b id="deliveryFee">¥0.00</b></div>
+        <div><p>金额优惠</p><b id="amountDiscount">-¥0.00</b></div>
+        <div><p>时间优惠</p><b id="timeDiscount">-¥0.00</b></div>
+        <div class="pay-total"><p>最终应付</p><b id="finalTotal">¥0.00</b></div>
+      </div>
+      <input type="button" class="checkout-btn" value="确认结算" onclick="checkout()">
+      <div id="checkoutMessage" class="message">选择商品后即可结算。</div>
+    </div>
+  </div>
+
+  <div class="goods-heading" id="goodsArea">
+    <div>
+      <h2>本店精选商品</h2>
+      <p>共展示3种商品：前两种使用Emoji，第三种使用外部图片。</p>
+    </div>
+  </div>
+
+  <div class="goods-grid">
+    <div class="goods-card">
+      <div class="goods-picture"><span class="emoji-product">🍿</span><i>精选商品 01</i></div>
+      <h3 id="goodsName0">焦糖爆米花</h3>
+      <p class="goods-desc">香甜酥脆 · 追剧必备</p>
+      <div class="goods-price">¥<span id="goodsPrice0">15.80</span></div>
+      <input type="button" value="加入购物车" onclick="addToCart(0)">
+    </div>
+    <div class="goods-card">
+      <div class="goods-picture"><span class="emoji-product">🍫</span><i>精选商品 02</i></div>
+      <h3 id="goodsName1">丝滑黑巧克力</h3>
+      <p class="goods-desc">浓郁可可 · 独立小包装</p>
+      <div class="goods-price">¥<span id="goodsPrice1">22.90</span></div>
+      <input type="button" value="加入购物车" onclick="addToCart(1)">
+    </div>
+    <div class="goods-card">
+      <div class="goods-picture"><img src="images/product3.svg" alt="每日坚果礼盒图片" id="productImage"></div>
+      <h3 id="goodsName2">每日坚果礼盒</h3>
+      <p class="goods-desc">六种坚果 · 每日一包</p>
+      <div class="goods-price">¥<span id="goodsPrice2">39.90</span></div>
+      <input type="button" value="加入购物车" onclick="addToCart(2)">
+    </div>
+  </div>
+
+  <div class="rules panel">
+    <h2>本店优惠规则</h2>
+    <div class="rules-grid">
+      <div>
+        <b>金额优惠</b>
+        <p id="amountRuleText">不足59元免配送；满59元不满99元加收6元配送费；满99元立减10元并免配送费。</p>
+      </div>
+      <div>
+        <b>时间优惠</b>
+        <p id="timeRuleText">学号末位7：12:00–14:00 减3元；20:00–23:00 减6元。</p>
+      </div>
+      <div>
+        <b>结算说明</b>
+        <p>金额优惠和时间优惠可按规则叠加。</p>
+      </div>
+    </div>
+    <p class="note">本页面仅为课堂模拟，不涉及真实交易或支付。</p>
+  </div>
+
+  <div class="footer">闲味铺子 · 零食特产主题商城 · 学号末位7 · JavaScript 基础语法教学示例</div>
+</div>
+
+<script>
+// ===================== 学生主要修改区域：商品与店铺信息 =====================
+// 学号末位7：商城主题为“零食特产”。
+// 前两种商品使用Emoji，第三种商品使用images文件夹中的外部图片。
+var shopName = "闲味铺子";
+var goods = [
+    {name:"焦糖爆米花", price:15.80},
+    {name:"丝滑黑巧克力", price:22.90},
+    {name:"每日坚果礼盒", price:39.90}
+];
+
+// ===================== 本学号对应的优惠规则 =====================
+// 学号末位7：
+// 优惠时段一 12:00-14:00 减3元；
+// 优惠时段二 20:00-23:00 减6元。
+var noonStart = 12 * 60;
+var noonEnd = 14 * 60;
+var noonOff = 3;
+var eveningStart = 20 * 60;
+var eveningEnd = 23 * 60;
+var eveningOff = 6;
+
+var cart = [0, 0, 0];
+
+// 把店铺名称同步到页面标题、品牌区和主标题
+function applyShopInfo() {
+    document.title = shopName + "｜个性化线上商城";
+    document.getElementById("brandName").innerHTML = shopName + " <small>SNACK STORE</small>";
+    document.getElementById("heroTitle").innerHTML = "欢迎来到" + shopName;
+}
+
+// 加入购物车：点击一次，数量增加1
+function addToCart(index) {
+    cart[index] = cart[index] + 1;
+    showCart();
+}
+
+// 遍历购物车，计算数量、商品小计和总额
+function showCart() {
+    var goodsTotal = 0;
+    var count = 0;
+    var cartText = "";
+
+    for (var i = 0; i < goods.length; i++) {
+        if (cart[i] > 0) {
+            var itemTotal = goods[i].price * cart[i];
+            goodsTotal = goodsTotal + itemTotal;
+            count = count + cart[i];
+            cartText = cartText + "<div class='cart-row'>" +
+                "<p>" + goods[i].name + " × " + cart[i] + "</p>" +
+                "<b>¥" + itemTotal.toFixed(2) + "</b>" +
+                "<input type='button' value='移除1件' onclick='removeItem(" + i + ")'>" +
+                "</div>";
+        }
+    }
+
+    if (count == 0) {
+        cartText = "请先选择商品。";
+    }
+
+    document.getElementById("cartItems").innerHTML = cartText;
+    document.getElementById("cartCount").innerHTML = count;
+    document.getElementById("goodsTotal").innerHTML = "¥" + goodsTotal.toFixed(2);
+    calculateOrder(goodsTotal);
+}
+
+// 移除商品：每次减少1件
+function removeItem(index) {
+    if (cart[index] > 0) {
+        cart[index] = cart[index] - 1;
+    }
+    showCart();
+}
+
+// 根据金额与当前时间计算优惠
+function calculateOrder(price) {
+    var delivery = 0;
+    var amountOff = 0;
+    var timeOff = 0;
+
+    // 统一金额规则
+    if (price < 59) {
+        delivery = 0;
+        amountOff = 0;
+    }
+    else if (price < 99) {
+        delivery = 6;
+        amountOff = 0;
+    }
+    else {
+        delivery = 0;
+        amountOff = 10;
+    }
+
+    var now = new Date();
+    var currentMinutes = now.getHours() * 60 + now.getMinutes();
+
+    // 购物车有商品时才应用时间优惠
+    if (price > 0) {
+        // 学号末位7对应的两个优惠时段
+        if (currentMinutes >= noonStart && currentMinutes < noonEnd) {
+            timeOff = noonOff;
+        }
+        else if (currentMinutes >= eveningStart && currentMinutes < eveningEnd) {
+            timeOff = eveningOff;
+        }
+    }
+
+    var finalPrice = price + delivery - amountOff - timeOff;
+    if (finalPrice < 0) {
+        finalPrice = 0;
+    }
+
+    document.getElementById("deliveryFee").innerHTML = "¥" + delivery.toFixed(2);
+    document.getElementById("amountDiscount").innerHTML = "-¥" + amountOff.toFixed(2);
+    document.getElementById("timeDiscount").innerHTML = "-¥" + timeOff.toFixed(2);
+    document.getElementById("finalTotal").innerHTML = "¥" + finalPrice.toFixed(2);
+}
+
+// 确认结算
+function checkout() {
+    var count = 0;
+    for (var i = 0; i < cart.length; i++) {
+        count = count + cart[i];
+    }
+    if (count == 0) {
+        document.getElementById("checkoutMessage").innerHTML = "购物车为空，请先选择商品。";
+    }
+    else {
+        document.getElementById("checkoutMessage").innerHTML =
+            "订单已生成（课堂模拟），共选择 " + count + " 件商品。";
+    }
+}
+
+// Date对象与CSS模拟时钟
+function showTime() {
+    var now = new Date();
+    var year = now.getFullYear();
+    var month = now.getMonth() + 1;
+    var day = now.getDate();
+    var hour = now.getHours();
+    var minute = now.getMinutes();
+    var second = now.getSeconds();
+
+    var timeText = String(hour).padStart(2,"0") + ":" +
+                   String(minute).padStart(2,"0") + ":" +
+                   String(second).padStart(2,"0");
+    document.getElementById("digitalTime").innerHTML = timeText;
+    document.getElementById("dateText").innerHTML =
+        year + "年" + month + "月" + day + "日";
+
+    var hourAngle = (hour % 12) * 30 + minute * 0.5;
+    var minuteAngle = minute * 6 + second * 0.1;
+    var secondAngle = second * 6;
+    document.getElementById("hourHand").style.transform =
+        "translateX(-50%) rotate(" + hourAngle + "deg)";
+    document.getElementById("minuteHand").style.transform =
+        "translateX(-50%) rotate(" + minuteAngle + "deg)";
+    document.getElementById("secondHand").style.transform =
+        "translateX(-50%) rotate(" + secondAngle + "deg)";
+
+    var currentMinutes = hour * 60 + minute;
+    if (currentMinutes >= noonStart && currentMinutes < noonEnd) {
+        document.getElementById("timeRule").innerHTML =
+            "午间优惠中：当前下单减 " + noonOff + " 元";
+    }
+    else if (currentMinutes >= eveningStart && currentMinutes < eveningEnd) {
+        document.getElementById("timeRule").innerHTML =
+            "晚间优惠中：当前下单减 " + eveningOff + " 元";
+    }
+    else {
+        document.getElementById("timeRule").innerHTML =
+            "当前不在优惠时段（12:00–14:00 减3元；20:00–23:00 减6元）";
+    }
+    showCart();
+}
+
+applyShopInfo();
+showCart();
+showTime();
+setInterval(showTime, 1000);
+</script>
+</body>
+</html>
